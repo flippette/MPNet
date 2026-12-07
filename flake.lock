@@ -36,7 +36,7 @@
         "type": "github"
       }
     },
-    "nixpkgs-cmake_3": {
+    "nixpkgs-cmake3": {
       "locked": {
         "lastModified": 1759012462,
         "narHash": "sha256-57BTV6Y2TfnDVN1BLHTYtA+f+ez9jfSa4klh0TKx5z8=",
@@ -56,7 +56,7 @@
       "inputs": {
         "flake-parts": "flake-parts",
         "nixpkgs": "nixpkgs",
-        "nixpkgs-cmake_3": "nixpkgs-cmake_3"
+        "nixpkgs-cmake3": "nixpkgs-cmake3"
       }
     }
   },

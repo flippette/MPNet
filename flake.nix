@@ -38,24 +38,9 @@
         packages.lcm = pkgs.lcm.overrideAttrs (prev: {
           nativeBuildInputs =
             prev.nativeBuildInputs
-            ++ (with pkgs; [
-              ninja
-              pcre2
+            ++ (with pkgs; [ninja jdk_headless pcre2 pypkgs.python]);
 
-              # language support
-              go
-              lua
-              openjdk
-              pypkgs.python
-            ]);
-
-          buildInputs =
-            prev.buildInputs
-            ++ (with pkgs; [
-              libsysprof-capture
-            ]);
-
-          outputs = ["out"];
+          buildInputs = prev.buildInputs ++ [pkgs.libsysprof-capture];
         });
 
         packages.libbot2 = pkgs.stdenv.mkDerivation (final: {
@@ -74,8 +59,8 @@
           __strictDeps = true;
 
           nativeBuildInputs = with pkgs; [
-            openjdk11
             cmake3
+            jdk11_headless
             pkg-config
 
             pypkgs.python
@@ -121,8 +106,8 @@
           __strictDeps = true;
 
           nativeBuildInputs = with pkgs; [
-            openjdk11
             cmake3
+            jdk11_headless
             pkg-config
 
             autoPatchelfHook
