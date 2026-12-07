@@ -1,7 +1,7 @@
 {
   inputs = {
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.11";
-    nixpkgs-cmake_3.url = "github:NixOS/nixpkgs/10ab3b0924fb6183a9f87c09ddb3bd65b16f3bf4";
+    nixpkgs-cmake3.url = "github:NixOS/nixpkgs/10ab3b0924fb6183a9f87c09ddb3bd65b16f3bf4";
 
     flake-parts.url = "github:hercules-ci/flake-parts";
     flake-parts.inputs.nixpkgs-lib.follows = "nixpkgs";
@@ -30,7 +30,7 @@
 
           overlays = [
             (self: super: {
-              cmake_3 = inputs.nixpkgs-cmake_3.legacyPackages.${system}.cmake;
+              cmake3 = inputs.nixpkgs-cmake3.legacyPackages.${system}.cmake;
             })
           ];
         };
@@ -74,8 +74,8 @@
           __strictDeps = true;
 
           nativeBuildInputs = with pkgs; [
-            cmake_3
             openjdk11
+            cmake3
             pkg-config
 
             pypkgs.python
@@ -121,8 +121,8 @@
           __strictDeps = true;
 
           nativeBuildInputs = with pkgs; [
-            cmake_3
             openjdk11
+            cmake3
             pkg-config
 
             autoPatchelfHook
