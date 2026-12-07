@@ -1,0 +1,20 @@
+diff --git a/rrtstar/src/rrts_main.cpp b/rrtstar/src/rrts_main.cpp
+index b27d9d3..9484c87 100644
+--- a/rrtstar/src/rrts_main.cpp
++++ b/rrtstar/src/rrts_main.cpp
+@@ -41,7 +41,6 @@ bool check(double *first, double *second)
+ 	else
+ 		return false;
+ }
+-int size = 50000;
+ int publishTree(lcm_t *lcm, planner_t &planner, System &system);
+ int publishPC(lcm_t *lcm, double nodes[8000][2], int sze, System &system);
+ int publishTraj(lcm_t *lcm, planner_t &planner, System &system, int num, string fod);
+@@ -56,7 +55,7 @@ string env_path = "env";
+ int main()
+ {
+
+-	double nodes[size][2]; // nodes from obstacle-free space that will become random start-goal pairs
++	double nodes[50000][2]; // nodes from obstacle-free space that will become random start-goal pairs
+
+ 	srand(time(0));

@@ -1,0 +1,9 @@
+# direnv
+/.direnv/
+
+# Nix
+/result
+/result-*
+
+# Python
+**/__pycache__/
