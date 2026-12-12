@@ -65,6 +65,9 @@
 
             pypkgs.python
             pypkgs.distutils
+
+            # lcm-gen
+            config.packages.lcm
           ];
 
           buildInputs = with pkgs; [
@@ -109,6 +112,9 @@
             cmake3
             jdk11_headless
             pkg-config
+
+            # lcm-gen
+            config.packages.lcm
 
             autoPatchelfHook
           ];
