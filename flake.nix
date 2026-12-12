@@ -56,7 +56,7 @@
 
           patches = [./patches/libbot2-huge-val.patch];
 
-          __strictDeps = true;
+          strictDeps = true;
 
           nativeBuildInputs = with pkgs; [
             cmake3
@@ -103,7 +103,7 @@
             ./patches/data-generation-ambiguous-ref.patch
           ];
 
-          __strictDeps = true;
+          strictDeps = true;
 
           nativeBuildInputs = with pkgs; [
             cmake3
